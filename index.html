@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>For My Princess ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+background:#0f0f1a;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* star background */
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+opacity:0.35;
+z-index:-1;
+}
+
+/* sections */
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+animation:fade 1.2s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(30px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+h1{
+font-size:45px;
+color:#ff6b9c;
+}
+
+h2{
+font-size:32px;
+color:#ff6b9c;
+}
+
+p{
+max-width:650px;
+font-size:20px;
+line-height:1.6;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background:#ff4d6d;
+color:white;
+margin-top:25px;
+box-shadow:0 0 20px rgba(255,77,109,0.7);
+}
+
+/* gallery */
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+margin-top:25px;
+}
+
+.gallery img{
+width:240px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* video */
+
+video{
+margin-top:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* moving no button */
+
+#no{
+position:absolute;
+background:#444;
+}
+
+/* floating hearts */
+
+.heart{
+position:fixed;
+color:#ff4d6d;
+font-size:28px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1}
+100%{transform:translateY(-100vh);opacity:0}
+}
+
+/* music button */
+
+#musicBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:1000;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<button id="musicBtn" onclick="playMusic()">🎵 Play Music</button>
+
+<!-- INTRO -->
+
+<section id="page1">
+
+<h1>For Rebecca ❤️</h1>
+
+<p id="typing"></p>
+
+<button onclick="nextPage(2)">Start Our Story</button>
+
+</section>
+
+
+<!-- BEGINNING -->
+
+<section id="page2" style="display:none">
+
+<h1>The Beginning</h1>
+
+<p>
+Rebecca, from the moment we started talking,
+something about you felt different.
+</p>
+
+<p>
+I didn’t realize it then,
+but that moment became one of my favorite memories.
+</p>
+
+<div class="gallery">
+
+<img src="pic1.jpeg">
+<img src="pic2.jpeg">
+
+</div>
+
+<button onclick="nextPage(3)">Next</button>
+
+</section>
+
+
+<!-- WHEN I FELL -->
+
+<section id="page3" style="display:none">
+
+<h1>When I Fell For You ❤️</h1>
+
+<p>
+Rebecca… when I saw this video of you,
+something about it stayed with me.
+</p>
+
+<p>
+That was when I realized
+my princess had my heart.
+</p>
+
+<video width="520" controls>
+
+<source src="when-i-fell.mp4" type="video/mp4">
+
+</video>
+
+<button onclick="nextPage(4)">Next</button>
+
+</section>
+
+
+<!-- GOOFY -->
+
+<section id="page4" style="display:none">
+
+<h1>Our Goofy Moments 😂</h1>
+
+<p>
+One thing I love about us
+is that we can just be ourselves.
+</p>
+
+<div class="gallery">
+
+<img src="goofy1.jpeg">
+<img src="goofy2.jpeg">
+
+</div>
+
+<button onclick="nextPage(5)">Next</button>
+
+</section>
+
+
+<!-- WHY -->
+
+<section id="page5" style="display:none">
+
+<h1>Why I Like You ❤️</h1>
+
+<p>
+Rebecca, you make everything feel easy.
+</p>
+
+<p>
+Your smile, your energy,
+and the way you carry yourself
+is something I admire deeply.
+</p>
+
+<p>
+Being around you always leaves me smiling,
+my princess.
+</p>
+
+<button onclick="nextPage(6)">Next</button>
+
+</section>
+
+
+<!-- NOW -->
+
+<section id="page6" style="display:none">
+
+<h1>Now</h1>
+
+<p>
+Spending time with you
+has become one of my favorite things.
+</p>
+
+<p>
+The more I get to know you,
+the more special you become to me.
+</p>
+
+<button onclick="nextPage(7)">Next</button>
+
+</section>
+
+
+<!-- FUTURE -->
+
+<section id="page7" style="display:none">
+
+<h1>Where I Hope We Go</h1>
+
+<p>
+More memories.
+More laughs.
+More goofy pictures.
+</p>
+
+<p>
+And hopefully many more beautiful moments together.
+</p>
+
+<button onclick="nextPage(8)">Continue</button>
+
+</section>
+
+
+<!-- FINAL QUESTION -->
+
+<section id="page8" style="display:none">
+
+<h1>Rebecca...</h1>
+
+<h2>Will you be my girlfriend? ❤️</h2>
+
+<p>
+Because my princess deserves to know
+how special she is to me.
+</p>
+
+<button onclick="yesAnswer()">Yes ❤️</button>
+
+<button id="no" onmouseover="moveButton()">No 😅</button>
+
+</section>
+
+
+<script>
+
+/* PLAY MUSIC */
+
+function playMusic(){
+
+let music=document.getElementById("bgMusic")
+
+music.play()
+
+document.getElementById("musicBtn").style.display="none"
+
+}
+
+/* PAGE SWITCH */
+
+function nextPage(page){
+
+document.querySelectorAll("section").forEach(s=>{
+s.style.display="none"
+})
+
+document.getElementById("page"+page).style.display="flex"
+
+}
+
+/* YES ANSWER */
+
+function yesAnswer(){
+
+document.body.innerHTML=`
+
+<section style="height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#ff4d6d;color:white">
+
+<h1>You just made me the happiest guy ❤️</h1>
+
+<p>This is only the beginning for us, my princess.</p>
+
+</section>
+
+`
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div")
+heart.className="heart"
+heart.innerHTML="❤️"
+heart.style.left=Math.random()*100+"vw"
+heart.style.animationDuration=(Math.random()*3+3)+"s"
+
+document.body.appendChild(heart)
+
+}
+
+}
+
+/* MOVE NO BUTTON */
+
+function moveButton(){
+
+let button=document.getElementById("no")
+
+let x=Math.random()*window.innerWidth
+let y=Math.random()*window.innerHeight
+
+button.style.left=x+"px"
+button.style.top=y+"px"
+
+}
+
+/* TYPEWRITER */
+
+let text="My Princess, I made something small for you. A little journey through memories and how I truly feel about you."
+
+let i=0
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i)
+
+i++
+
+setTimeout(typing,40)
+
+}
+
+}
+
+typing()
+
+</script>
+
+</body>
+
+</html>
